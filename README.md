@@ -1,4 +1,4 @@
-# casan
+# goose
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/ba397ab4-2c96-4a6b-ada3-6c4151a89978/deploy-status)](https://app.netlify.com/sites/enough/deploys)
 [![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg)](http://commitizen.github.io/cz-cli/)
